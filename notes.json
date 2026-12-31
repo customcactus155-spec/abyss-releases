@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.6",
+    "date": "31/12/2026",
+    "CORRIGIDO": [
+      "importar conteúdo mrpack e dawnpack diretamente com hashes Modrinth"
+    ]
+  },
+  {
     "version": "1.0.5",
     "date": "31/12/2026",
     "CORRIGIDO": [

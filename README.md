@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.5
+# Abyss Launcher 1.0.6
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.6 · 31/12/2026
+
+**CORRIGIDO**
+
+- importar conteúdo mrpack e dawnpack diretamente com hashes Modrinth
 
 ## 1.0.5 · 31/12/2026
 
