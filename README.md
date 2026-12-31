@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.7
+# Abyss Launcher 1.0.8
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.8 · 31/12/2026
+
+**CORRIGIDO**
+
+- download de modpacks com certificados do Windows, tentativas e diagnóstico detalhado
 
 ## 1.0.7 · 31/12/2026
 

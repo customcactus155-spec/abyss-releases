@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.8",
+    "date": "31/12/2026",
+    "CORRIGIDO": [
+      "download de modpacks com certificados do Windows, tentativas e diagnóstico detalhado"
+    ]
+  },
+  {
     "version": "1.0.7",
     "date": "31/12/2026",
     "ADICIONADO": [
