@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.3",
+    "date": "31/12/2026",
+    "ADICIONADO": [
+      "Login Microsoft por código e uso de contas salvas do PortableMC em Entrar, sem configurar ID. JOGAR usa a instância selecionada do Abyss."
+    ]
+  },
+  {
     "version": "1.0.2",
     "date": "31/12/2026",
     "MELHORADO": [

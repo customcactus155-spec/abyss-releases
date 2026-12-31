@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.2
+# Abyss Launcher 1.0.3
 
-Windows x64 • instalação única com atualização automática. O login Minecraft ainda exige o cadastro do aplicativo Microsoft do Abyss.
+Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.3 · 31/12/2026
+
+**ADICIONADO**
+
+- Login Microsoft por código e uso de contas salvas do PortableMC em Entrar, sem configurar ID. JOGAR usa a instância selecionada do Abyss.
 
 ## 1.0.2 · 31/12/2026
 
