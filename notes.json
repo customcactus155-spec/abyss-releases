@@ -1,0 +1,40 @@
+[
+  {
+    "version": "1.0.1",
+    "date": "31/12/2026",
+    "MELHORADO": [
+      "A versão instalada agora aparece em roxo ao lado de Novidades."
+    ],
+    "ADICIONADO": [
+      "Verificação da atualização entre duas instalações no Windows."
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "31/12/2026",
+    "image": "intro-release.jpg",
+    "ADICIONADO": [
+      "Atualizador independente e painel de novidades."
+    ],
+    "MELHORADO": [
+      "Retomada de downloads e reaproveitamento de conteúdo já instalado."
+    ],
+    "CORRIGIDO": [
+      "Arquivos oficiais ausentes podem ser restaurados pelo canal assinado."
+    ]
+  },
+  {
+    "version": "1.0.0-beta.2",
+    "date": "31/12/2026",
+    "MELHORADO": [
+      "Atalho pessoal para o Microsoft Entra separado das contas Minecraft."
+    ]
+  },
+  {
+    "version": "1.0.0-beta.1",
+    "date": "31/12/2026",
+    "ADICIONADO": [
+      "Instâncias, mods, skins locais e fundos personalizados."
+    ]
+  }
+]

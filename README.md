@@ -1,6 +1,16 @@
-# Abyss Launcher 1.0.0
+# Abyss Launcher 1.0.1
 
 Windows x64 • instalação única com atualização automática. O login Minecraft ainda exige o cadastro do aplicativo Microsoft do Abyss.
+
+## 1.0.1 · 31/12/2026
+
+**ADICIONADO**
+
+- Verificação da atualização entre duas instalações no Windows.
+
+**MELHORADO**
+
+- A versão instalada agora aparece em roxo ao lado de Novidades.
 
 ## 1.0.0 · 31/12/2026
 
