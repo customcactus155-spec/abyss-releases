@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.2",
+    "date": "31/12/2026",
+    "MELHORADO": [
+      "Fix release checkout by fetching complete Git objects before build"
+    ]
+  },
+  {
     "version": "1.0.1",
     "date": "31/12/2026",
     "MELHORADO": [
