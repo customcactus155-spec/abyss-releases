@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.10
+# Abyss Launcher 1.0.11
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.11 · 31/12/2026
+
+**ADICIONADO**
+
+- menu próprio do Abyss no Shift direito, 24 opções, editor de HUD e três perfis para Fabric 1.21.1 e 1.21.11
 
 ## 1.0.10 · 31/12/2026
 
