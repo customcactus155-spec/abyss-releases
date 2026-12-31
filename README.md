@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.8
+# Abyss Launcher 1.0.9
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.9 · 31/12/2026
+
+**CORRIGIDO**
+
+- recuperar links de mods pelo SHA-512, importar BetterHitreg e usar certificados do Windows no catálogo Modrinth
 
 ## 1.0.8 · 31/12/2026
 

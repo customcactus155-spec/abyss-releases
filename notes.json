@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.9",
+    "date": "31/12/2026",
+    "CORRIGIDO": [
+      "recuperar links de mods pelo SHA-512, importar BetterHitreg e usar certificados do Windows no catálogo Modrinth"
+    ]
+  },
+  {
     "version": "1.0.8",
     "date": "31/12/2026",
     "CORRIGIDO": [
