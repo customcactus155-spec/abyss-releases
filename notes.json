@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.10",
+    "date": "31/12/2026",
+    "ADICIONADO": [
+      "abrir o Mod Menu com Shift direito em jogo no Fabric 1.21.1 e 1.21.11"
+    ]
+  },
+  {
     "version": "1.0.9",
     "date": "31/12/2026",
     "CORRIGIDO": [

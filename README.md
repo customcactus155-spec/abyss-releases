@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.9
+# Abyss Launcher 1.0.10
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.10 · 31/12/2026
+
+**ADICIONADO**
+
+- abrir o Mod Menu com Shift direito em jogo no Fabric 1.21.1 e 1.21.11
 
 ## 1.0.9 · 31/12/2026
 
