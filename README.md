@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.4
+# Abyss Launcher 1.0.5
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.5 · 31/12/2026
+
+**CORRIGIDO**
+
+- separar importação de modpack da instalação de dependências para PortableMC e melhorar diagnóstico
 
 ## 1.0.4 · 31/12/2026
 

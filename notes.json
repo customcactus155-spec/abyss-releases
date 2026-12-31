@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.5",
+    "date": "31/12/2026",
+    "CORRIGIDO": [
+      "separar importação de modpack da instalação de dependências para PortableMC e melhorar diagnóstico"
+    ]
+  },
+  {
     "version": "1.0.4",
     "date": "31/12/2026",
     "CORRIGIDO": [
