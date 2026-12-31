@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.6
+# Abyss Launcher 1.0.7
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.7 · 31/12/2026
+
+**ADICIONADO**
+
+- selecionar Dawnpack e MRPack no importador de instâncias
 
 ## 1.0.6 · 31/12/2026
 

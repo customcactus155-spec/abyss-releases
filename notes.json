@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.7",
+    "date": "31/12/2026",
+    "ADICIONADO": [
+      "selecionar Dawnpack e MRPack no importador de instâncias"
+    ]
+  },
+  {
     "version": "1.0.6",
     "date": "31/12/2026",
     "CORRIGIDO": [
