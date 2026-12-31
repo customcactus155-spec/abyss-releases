@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.4",
+    "date": "31/12/2026",
+    "CORRIGIDO": [
+      "Login como no Abyss antigo com PortableMC integrado, sem download ao entrar. Contas salvas do PortableMC e do Abyss antigo disponíveis em Entrar."
+    ]
+  },
+  {
     "version": "1.0.3",
     "date": "31/12/2026",
     "ADICIONADO": [
