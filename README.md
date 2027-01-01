@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.15
+# Abyss Launcher 1.0.16
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.16 · 01/01/2027
+
+**ADICIONADO**
+
+- HUD Abyss White redesenhado, fontes, estilos, prévias, mira e opções individuais
 
 ## 1.0.15 · 01/01/2027
 
