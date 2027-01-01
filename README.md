@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.16
+# Abyss Launcher 1.0.17
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.17 · 01/01/2027
+
+**ADICIONADO**
+
+- Novo launcher Estúdio com cores personalizáveis, catálogo Modrinth e menu compacto no Shift Direito. Escolha as partes do HUD e personalize o placar.
 
 ## 1.0.16 · 01/01/2027
 
