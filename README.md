@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.18
+# Abyss Launcher 1.0.19
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.19 · 01/01/2027
+
+**ADICIONADO**
+
+- Modrinth na barra lateral, filtros de versão e loader, seleção em lote, temas, diagnóstico, instâncias duplicáveis e downloads com cache. HUD 1.7 com ícones opcionais, título local no placar e proteção contra sobreposição ao arrastar.
 
 ## 1.0.18 · 01/01/2027
 

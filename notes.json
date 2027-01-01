@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.19",
+    "date": "01/01/2027",
+    "ADICIONADO": [
+      "Modrinth na barra lateral, filtros de versão e loader, seleção em lote, temas, diagnóstico, instâncias duplicáveis e downloads com cache. HUD 1.7 com ícones opcionais, título local no placar e proteção contra sobreposição ao arrastar."
+    ]
+  },
+  {
     "version": "1.0.18",
     "date": "01/01/2027",
     "ADICIONADO": [
