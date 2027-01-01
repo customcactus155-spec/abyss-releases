@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.20",
+    "date": "01/01/2027",
+    "CORRIGIDO": [
+      "Impede cliques simultâneos ao ativar e remover o mesmo mod. Inclui o HUD 1.7.2 com CPU, texto personalizado, item na mão e ponto de referência. Corrige o acesso às opções de métricas no tema branco."
+    ]
+  },
+  {
     "version": "1.0.19",
     "date": "01/01/2027",
     "ADICIONADO": [

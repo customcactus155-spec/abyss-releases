@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.19
+# Abyss Launcher 1.0.20
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.20 · 01/01/2027
+
+**CORRIGIDO**
+
+- Impede cliques simultâneos ao ativar e remover o mesmo mod. Inclui o HUD 1.7.2 com CPU, texto personalizado, item na mão e ponto de referência. Corrige o acesso às opções de métricas no tema branco.
 
 ## 1.0.19 · 01/01/2027
 
