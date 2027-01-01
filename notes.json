@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.15",
+    "date": "01/01/2027",
+    "ADICIONADO": [
+      "roda de 6 emotes locais, cosméticos via pacotes, efeitos de morte, Shield Status, Armor Warning, No Hurt Cam e correção do fundo"
+    ]
+  },
+  {
     "version": "1.0.14",
     "date": "01/01/2027",
     "ADICIONADO": [

@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.14
+# Abyss Launcher 1.0.15
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.15 · 01/01/2027
+
+**ADICIONADO**
+
+- roda de 6 emotes locais, cosméticos via pacotes, efeitos de morte, Shield Status, Armor Warning, No Hurt Cam e correção do fundo
 
 ## 1.0.14 · 01/01/2027
 
