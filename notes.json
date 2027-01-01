@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.13",
+    "date": "01/01/2027",
+    "ADICIONADO": [
+      "menu do Shift direito com grade de três colunas, busca, favoritos, temas e dez novos indicadores de HUD"
+    ]
+  },
+  {
     "version": "1.0.12",
     "date": "01/01/2027",
     "ADICIONADO": [

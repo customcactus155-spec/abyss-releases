@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.12
+# Abyss Launcher 1.0.13
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.13 · 01/01/2027
+
+**ADICIONADO**
+
+- menu do Shift direito com grade de três colunas, busca, favoritos, temas e dez novos indicadores de HUD
 
 ## 1.0.12 · 01/01/2027
 
