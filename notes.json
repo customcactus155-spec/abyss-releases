@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.12",
+    "date": "01/01/2027",
+    "ADICIONADO": [
+      "HUD com teclas animadas, armadura com ícones e durabilidade, FPS e CPS centralizados e ajuste de escala pela roda do mouse"
+    ]
+  },
+  {
     "version": "1.0.11",
     "date": "31/12/2026",
     "ADICIONADO": [

@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.11
+# Abyss Launcher 1.0.12
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.12 · 01/01/2027
+
+**ADICIONADO**
+
+- HUD com teclas animadas, armadura com ícones e durabilidade, FPS e CPS centralizados e ajuste de escala pela roda do mouse
 
 ## 1.0.11 · 31/12/2026
 
