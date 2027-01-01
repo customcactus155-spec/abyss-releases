@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.18",
+    "date": "01/01/2027",
+    "ADICIONADO": [
+      "Editor do HUD com camadas por perfil e painel de propriedades. Clique com o botão direito para ajustar escala, posição e fundo ou copiar o estilo."
+    ]
+  },
+  {
     "version": "1.0.17",
     "date": "01/01/2027",
     "ADICIONADO": [

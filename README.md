@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.17
+# Abyss Launcher 1.0.18
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.18 · 01/01/2027
+
+**ADICIONADO**
+
+- Editor do HUD com camadas por perfil e painel de propriedades. Clique com o botão direito para ajustar escala, posição e fundo ou copiar o estilo.
 
 ## 1.0.17 · 01/01/2027
 
