@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.27",
+    "date": "02/01/2027",
+    "ADICIONADO": [
+      "Abyss Client 1.11.2 — menu compacto, ícones vetoriais dos módulos e antialiasing de texto"
+    ]
+  },
+  {
     "version": "1.0.26",
     "date": "02/01/2027",
     "CORRIGIDO": [
