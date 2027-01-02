@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.21
+# Abyss Launcher 1.0.22
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.22 · 02/01/2027
+
+**ADICIONADO**
+
+- Abyss Client 1.9.0. Dez cenários no menu, doze acessórios de prévia e dezesseis gestos e poses locais. Skin Classic ou Slim com camada externa, atualização por perfil e cache. Clique no nome da cena para ajustar câmera, luz e desempenho.
 
 ## 1.0.21 · 02/01/2027
 
