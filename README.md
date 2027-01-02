@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.27
+# Abyss Launcher 1.0.28
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.28 · 02/01/2027
+
+**MELHORADO**
+
+- render FPS as clean antialiased text without decorative icon
 
 ## 1.0.27 · 02/01/2027
 
