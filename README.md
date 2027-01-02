@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.23
+# Abyss Launcher 1.0.24
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.24 · 02/01/2027
+
+**ADICIONADO**
+
+- Abyss Client 1.11.0. Novo catálogo com 55 cosméticos, texturas animadas, ajustes e seis conjuntos. Use Shift Direito > Cosméticos. Os acessórios equipados aparecem localmente no menu e em terceira pessoa no Fabric 1.21.1 e 1.21.11. Refaça seus conjuntos para o novo catálogo.
 
 ## 1.0.23 · 02/01/2027
 
