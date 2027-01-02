@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.20
+# Abyss Launcher 1.0.21
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.21 · 02/01/2027
+
+**ADICIONADO**
+
+- Menu inicial do Abyss 1.8.0 com quatro layouts, cinco temas, imagem pessoal e compartilhamento de ajustes. Guarda-roupa local com oito acessórios de menu, prévia 3D e roda com oito gestos. F4 volta ao menu original nesta sessão.
 
 ## 1.0.20 · 01/01/2027
 
