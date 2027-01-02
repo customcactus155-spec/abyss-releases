@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.29
+# Abyss Launcher 1.0.30
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.30 · 02/01/2027
+
+**ADICIONADO**
+
+- Abyss Client 1.13.0 — 15 módulos HUD, estatísticas e contadores, correções de CPS e Ping
 
 ## 1.0.29 · 02/01/2027
 
