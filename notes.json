@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.26",
+    "date": "02/01/2027",
+    "CORRIGIDO": [
+      "lista completa de versões oficiais Mojang e aceita snapshots, Alpha e Beta no PortableMC"
+    ]
+  },
+  {
     "version": "1.0.25",
     "date": "02/01/2027",
     "CORRIGIDO": [

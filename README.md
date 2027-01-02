@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.25
+# Abyss Launcher 1.0.26
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.26 · 02/01/2027
+
+**CORRIGIDO**
+
+- lista completa de versões oficiais Mojang e aceita snapshots, Alpha e Beta no PortableMC
 
 ## 1.0.25 · 02/01/2027
 
