@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.24
+# Abyss Launcher 1.0.25
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.25 · 02/01/2027
+
+**CORRIGIDO**
+
+- Abyss Client 1.11.1. Corrigida a duplicação das asas e da cauda do Dragão. Luvas visíveis em primeira pessoa e ajustes nos acessórios em terceira pessoa. Segure Alt esquerdo para girar a câmera sem virar o personagem. Os gestos genéricos saíram do catálogo. As poses de cenário continuam disponíveis e o catálogo de emotes está temporariamente vazio.
 
 ## 1.0.24 · 02/01/2027
 
