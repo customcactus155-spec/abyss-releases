@@ -1,6 +1,12 @@
-# Abyss Launcher 1.0.22
+# Abyss Launcher 1.0.23
 
 Windows x64 • instalação única com atualização automática. Use Entrar com Microsoft ou escolha uma conta salva pelo PortableMC.
+
+## 1.0.23 · 02/01/2027
+
+**ADICIONADO**
+
+- Abyss Client 1.10.0. Shift Direito abre os catálogos com prévia 3D, ajustes e conjuntos locais. Use B para abrir a roda de gestos no jogo. Configure de 4 a 12 espaços e arraste para organizar em Emotes > Editar roda.
 
 ## 1.0.22 · 02/01/2027
 
